@@ -1,0 +1,29 @@
+{
+    "id": "CAIN",
+    "title": "CAIN",
+    "description": "A fan made system for the ttrpg system 'CAIN' by Tom Bloom",
+    "version": "0.0.1",
+    "authors": {
+      "name": "ninjaking",
+      "discord": "ninjaking"
+    },
+    "compatibility": {
+      "minimum": 13,
+      "verified": 13
+    },
+    "esmodules": "CAIN.js",
+    "styles": "CAIN.css",
+    "languages": [{
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }],
+    "socket": false,
+    "grid": {
+      "distance": 1,
+      "units": "Square"
+    },
+    "url": "https://github.com/the1ninjaking/CAIN",
+    "manifest": "https://your/hosted/system/repo/system.json",
+    "download": "https://your/packaged/download/archive.zip"
+  }
