@@ -1,0 +1,48 @@
+{
+    "Actor": {
+        "types": [
+            "Player",
+            "Sin"
+        ],
+
+        "templates": {
+            "generalActors": {
+                "name": ""
+            }
+        },
+
+        "Player": {
+            "templates": ["generalActors"],
+            "details": {
+                "xid": "",
+                "blasphemy": "",
+                "agenda": "",
+                "sex": "",
+                "height": 0,
+                "weight": 0,
+                "hair": "",
+                "eye": ""
+            }
+        },
+
+        "Sin": {
+            "host": "",
+            "deceased": false,
+            "executed": 1012000,
+            "type": "",
+            "form": 1,
+            "category": 0
+        }
+    },
+
+    "Item": {
+        "types": [
+            "Item"
+        ],
+
+        "Item": {
+            "name": "item",
+            "info": ""
+        }
+    }
+}

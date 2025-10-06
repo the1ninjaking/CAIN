@@ -1,7 +1,7 @@
 {
     "id": "CAIN",
-    "title": "CAIN",
-    "description": "A fan made system for the ttrpg system 'CAIN' by Tom Bloom",
+    "title": "CAIN Core System",
+    "description": "A fan made system for the ttrpg system 'CAIN' by Tom Bloom. Get the game at https://tombloom.itch.io/cain",
     "version": "0.0.1",
     "authors": {
       "name": "ninjaking",
@@ -24,6 +24,6 @@
       "units": "Square"
     },
     "url": "https://github.com/the1ninjaking/CAIN",
-    "manifest": "https://your/hosted/system/repo/system.json",
-    "download": "https://your/packaged/download/archive.zip"
+    "manifest": "https://github.com/the1ninjaking/CAIN/blob/main/system.json",
+    "download": "https://github.com/the1ninjaking/CAIN/releases"
   }
